@@ -144,6 +144,21 @@ interesting projects. The fastest way to reach me:
 
 </div>
 
+
+---
+
+## ☕ Support My Work
+
+If my projects helped you or you enjoy my work, you can support me
+with a coffee. Thank you!
+
+<div align="center">
+
+<a href="https://raw.githubusercontent.com/matiasmasih/matiasmasih/main/Mobilepay.jpeg"><img src="https://img.shields.io/badge/MobilePay-0055A4?style=for-the-badge&logo=mobilepay&logoColor=white" alt="MobilePay" /></a>
+<a href="https://raw.githubusercontent.com/matiasmasih/matiasmasih/main/Paypal.jpeg"><img src="https://img.shields.io/badge/Donate_via_PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal" /></a>
+
+</div>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&fontAlignY=70" width="100%" alt="Thanks for visiting" />
